@@ -10,7 +10,7 @@ Outside of code I play competitive chess, which is where I first got interested 
 
 **[Hotel Booking Cancellation Prediction](https://github.com/SeafoodEnthusiast/hotel-cancellation-prediction)**
 End-to-end ML pipeline predicting whether a hotel reservation will be cancelled. Compared Random Forest and XGBoost, refactored the training workflow into OOP, and deployed the selected model as a Streamlit web app.
-`Python` `scikit-learn` `XGBoost` `Streamlit` · [Live demo](https://utsmodeldeployment-app-gbs2bah3cg3xpubngca83i.streamlit.app)
+`Python` `scikit-learn` `XGBoost` `Streamlit` · [Live demo](https://utsmodeldeployment-app-gbs2bah3cg3xpubngca83i.streamlit.app) · [Video Walkthrough](https://youtu.be/WgpLeYn3mrI)
 
 **[Customer Segmentation with K-Means](https://github.com/SeafoodEnthusiast/customer-segmentation-kmeans)**
 Clustered 3,900 e-commerce customers to find which promotional strategies fit each segment. The segmentation turned out to be driven by promotional behaviour rather than demographics where age and spending were identical across every cluster.
@@ -20,9 +20,15 @@ Clustered 3,900 e-commerce customers to find which promotional strategies fit ea
 Fine-tuned IndoBERT to classify Indonesian sports news into five categories (four football leagues and non-football), comparing a one-stage classifier against a two-stage hierarchical pipeline. The one-stage model performed better, with 90% test accuracy against 87.5% for the second stage. 
 `Python` `PyTorch` `Hugging Face` `IndoBERT` `Sastrawi` · [Video Walkthrough](https://youtu.be/zw3CpZmCiTM)
 
+**[Travel Destination Recommender & Budget Classifier](https://github.com/SeafoodEnthusiast/travel-destination-recommender)**
+Built a preference-based destination recommender, a Random Forest budget-tier classifier (78% accuracy across 560 global cities), and semantic city clustering using multilingual Sentence Transformer embeddings and K-Means.
+`Python` `scikit-learn` `Sentence Transformers` `LangChain` `K-Means`
+
 **[Obesity Level Prediction API](https://github.com/SeafoodEnthusiast/obesity-prediction-fastapi-streamlit)**
 End-to-end ML service that classifies obesity level from lifestyle and body measurements. Compared Random Forest and XGBoost, saved the best model with its preprocessing artifacts, and served it through a FastAPI backend with a Streamlit front end.
 `Python` `scikit-learn` `XGBoost` `FastAPI` `Streamlit` · [Video Walkthrough](https://youtu.be/YpMffL-X2fI)
+
+
 
 
 
