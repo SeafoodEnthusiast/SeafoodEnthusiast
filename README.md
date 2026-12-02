@@ -28,6 +28,10 @@ Built a preference-based destination recommender, a Random Forest budget-tier cl
 End-to-end ML service that classifies obesity level from lifestyle and body measurements. Compared Random Forest and XGBoost, saved the best model with its preprocessing artifacts, and served it through a FastAPI backend with a Streamlit front end.
 `Python` `scikit-learn` `XGBoost` `FastAPI` `Streamlit` · [Video Walkthrough](https://youtu.be/YpMffL-X2fI)
 
+**[On-Device AI Glaucoma Screening — Selected iOS Contributions](https://github.com/SeafoodEnthusiast/ondevice-ai-glaucoma-ios)**
+My personal Swift contributions extracted from a larger cross-functional team project at the Apple Developer Academy: AVFoundation camera capture & bilateral eye-scanning flow (MVVM), relational SwiftData persistence, local image storage, and JPG report export.
+`Swift` `SwiftUI` `AVFoundation` `SwiftData`
+
 
 
 
