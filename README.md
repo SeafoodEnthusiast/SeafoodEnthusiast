@@ -16,6 +16,10 @@ My personal Swift contributions extracted from a larger cross-functional team pr
 Solo iOS app that verifies suspicious Indonesian lottery messages from text, email, or screenshots (Vision OCR) by explaining *why* a message is dangerous rather than outputting a black-box score. Built a UI-decoupled deterministic signal engine, SwiftData history with recurring-pattern tracking, and headless CLI + OCR regression runners (26/26 pass, 0 false negatives) after benchmarking Foundation Models and Create ML.
 `Swift` `SwiftUI` `Vision` `SwiftData` `Create ML` 
 
+**[FastWear — On-Device AI Wardrobe & Virtual Styling (Selected iOS Contributions)](https://github.com/SeafoodEnthusiast/fastwear-ai-styling-ios)**
+My Swift contributions to a 5-person Apple Developer Academy iOS app shipped to TestFlight: 6-entity relational SwiftData persistence & local PNG storage, CoreML DINOv2 384-dim style scoring, Thin-Plate Spline garment warping, and Apple Image Playground styling/virtual try-on with Vision/CoreImage foreground cleanup.
+`Swift` `SwiftUI` `SwiftData` `CoreML` `Vision` `Image Playground`
+
 **[RainDrops — Offline Sensory iOS App](https://github.com/SeafoodEnthusiast/RainDrops)**
 Solo iOS app built under strict offline and 3-screen constraints at the Apple Developer Academy: real-time SwiftUI Canvas fog-wiping with destination-out masking, 50×50 pt spatial grid-coverage tracking, synchronized AVFoundation/AudioToolbox rain audio, and haptic feedback.
 `Swift` `SwiftUI` `AVFoundation` `AudioToolbox`
