@@ -17,7 +17,7 @@ Solo iOS app that verifies suspicious Indonesian lottery messages from text, ema
 `Swift` `SwiftUI` `Vision` `SwiftData` `Create ML` 
 
 **[FastWear — On-Device AI Wardrobe & Virtual Styling (Selected iOS Contributions)](https://github.com/SeafoodEnthusiast/fastwear-ai-styling-ios)**
-My Swift contributions to a 5-person Apple Developer Academy iOS app shipped to TestFlight: 6-entity relational SwiftData persistence & local PNG storage, CoreML DINOv2 384-dim style scoring, Thin-Plate Spline garment warping, and Apple Image Playground styling/virtual try-on with Vision/CoreImage foreground cleanup.
+My Swift contributions to a team challenge in Apple Developer Academy iOS app shipped to TestFlight: 6-entity relational SwiftData persistence & local PNG storage, CoreML DINOv2 384-dim style scoring, Thin-Plate Spline garment warping, and Apple Image Playground styling/virtual try-on with Vision/CoreImage foreground cleanup.
 `Swift` `SwiftUI` `SwiftData` `CoreML` `Vision` `Image Playground`
 
 **[RainDrops — Offline Sensory iOS App](https://github.com/SeafoodEnthusiast/RainDrops)**
