@@ -8,6 +8,10 @@ Outside of code I play competitive chess, which is where I first got interested 
 
 ### Projects
 
+**[CekDulu — Explainable On-Device Scam Verification App](https://github.com/SeafoodEnthusiast/CekDulu)**
+Solo iOS app that verifies suspicious Indonesian lottery messages from text, email, or screenshots (Vision OCR) by explaining *why* a message is dangerous rather than outputting a black-box score. Built a UI-decoupled deterministic signal engine, SwiftData history with recurring-pattern tracking, and headless CLI + OCR regression runners (26/26 pass, 0 false negatives) after benchmarking Foundation Models and Create ML.
+`Swift` `SwiftUI` `Vision` `SwiftData` `Create ML` 
+
 **[RainDrops — Offline Sensory iOS App](https://github.com/SeafoodEnthusiast/RainDrops)**
 Solo iOS app built under strict offline and 3-screen constraints at the Apple Developer Academy: real-time SwiftUI Canvas fog-wiping with destination-out masking, 50×50 pt spatial grid-coverage tracking, synchronized AVFoundation/AudioToolbox rain audio, and haptic feedback.
 `Swift` `SwiftUI` `AVFoundation` `AudioToolbox`
