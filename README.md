@@ -1,12 +1,14 @@
 ## Hi, I'm Alessandro Moreno Lawadinata 
 
-Data Science student at Bina Nusantara University and a learner at the Apple Developer Academy @ BINUS, Tangerang. I work mostly on machine learning by taking a problem from raw data through to something that actually runs, and I'm currently learning iOS development in Swift.
+Data Science student at Bina Nusantara University and a learner at the Apple Developer Academy @ BINUS, Tangerang. I build end-to-end machine learning systems in Python and native iOS / on-device AI apps in Swift and SwiftUI.
 
 Outside of code I play competitive chess, which is where I first got interested in pattern recognition and decision-making under constraints.
 
 ---
 
 ### Projects
+
+#### iOS & On-Device AI
 
 **[On-Device AI Glaucoma Screening — Selected iOS Contributions](https://github.com/SeafoodEnthusiast/ondevice-ai-glaucoma-ios)**
 My personal Swift contributions extracted from a larger cross-functional team project at the Apple Developer Academy: AVFoundation camera capture & bilateral eye-scanning flow (MVVM), relational SwiftData persistence, local image storage, and JPG report export.
@@ -23,6 +25,8 @@ My Swift contributions to a team challenge in Apple Developer Academy iOS app sh
 **[RainDrops — Offline Sensory iOS App](https://github.com/SeafoodEnthusiast/RainDrops)**
 Solo iOS app built under strict offline and 3-screen constraints at the Apple Developer Academy: real-time SwiftUI Canvas fog-wiping with destination-out masking, 50×50 pt spatial grid-coverage tracking, synchronized AVFoundation/AudioToolbox rain audio, and haptic feedback.
 `Swift` `SwiftUI` `AVFoundation` `AudioToolbox`
+
+#### Data Science & Machine Learning
 
 **[Hotel Booking Cancellation Prediction](https://github.com/SeafoodEnthusiast/hotel-cancellation-prediction)**
 End-to-end ML pipeline predicting whether a hotel reservation will be cancelled. Compared Random Forest and XGBoost, refactored the training workflow into OOP, and deployed the selected model as a Streamlit web app.
@@ -56,7 +60,7 @@ End-to-end ML service that classifies obesity level from lifestyle and body meas
 
 - Building iOS applications in Swift and SwiftUI at the Apple Developer Academy
 - Strengthening my SQL and data visualisation skills
-- Open to internship opportunities in data science and analytics
+- Open to internship opportunities in software engineering, iOS Development, and data science and analytics, 
 
 ### Reach me
 
