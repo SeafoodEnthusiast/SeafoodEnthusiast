@@ -8,6 +8,10 @@ Outside of code I play competitive chess, which is where I first got interested 
 
 ### Projects
 
+**[RainDrops — Offline Sensory iOS App](https://github.com/SeafoodEnthusiast/RainDrops)**
+Solo iOS app built under strict offline and 3-screen constraints at the Apple Developer Academy: real-time SwiftUI Canvas fog-wiping with destination-out masking, 50×50 pt spatial grid-coverage tracking, synchronized AVFoundation/AudioToolbox rain audio, and haptic feedback.
+`Swift` `SwiftUI` `AVFoundation` `AudioToolbox`
+
 **[Hotel Booking Cancellation Prediction](https://github.com/SeafoodEnthusiast/hotel-cancellation-prediction)**
 End-to-end ML pipeline predicting whether a hotel reservation will be cancelled. Compared Random Forest and XGBoost, refactored the training workflow into OOP, and deployed the selected model as a Streamlit web app.
 `Python` `scikit-learn` `XGBoost` `Streamlit` · [Live demo](https://utsmodeldeployment-app-gbs2bah3cg3xpubngca83i.streamlit.app) · [Video Walkthrough](https://youtu.be/WgpLeYn3mrI)
